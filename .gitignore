@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+.venv/
+.direnv/
+_archive/
+logs/
+plots/
+logs/all.log
+data/cifar-10-python.tar.gz
+runs.csv
